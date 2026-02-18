@@ -1,0 +1,19 @@
+body {
+    background: #f460ac;
+}
+div {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-radius: 7px;
+    box-shadow: 3px 1px 5px black;
+}
+
+#res {
+    font-size: 25px;
+}
+#ver {
+    font-family: italic;
+    color: rgb(121, 8, 227);
+}
+
